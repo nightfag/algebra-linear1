@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Plataforma de Álgebra Linear</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Plataforma de Álgebra Linear</h1>
+<p class="subtitle">Operações com Matrizes e Sistemas Lineares</p>
+<hr>
+
+<div class="section-title">Configuração da Matriz A</div>
+Linhas <input type="number" id="rowsA" min="1">
+Colunas <input type="number" id="colsA" min="1">
+<button onclick="criarMatriz('A')">Criar Matriz A</button>
+<div id="inputsA"></div>
+
+<hr>
+
+<div class="section-title">Configuração da Matriz B</div>
+Linhas <input type="number" id="rowsB" min="1">
+Colunas <input type="number" id="colsB" min="1">
+<button onclick="criarMatriz('B')">Criar Matriz B</button>
+<div id="inputsB"></div>
+
+<hr>
+
+<div class="section-title">Operações</div>
+<button onclick="transposta('A')">Transposta A</button>
+<button onclick="transposta('B')">Transposta B</button>
+<button onclick="soma()">Somar A + B</button>
+<button onclick="multiplicar()">Multiplicação Elemento</button>
+<button onclick="dot()">Multiplicação de Matrizes</button>
+<button onclick="gauss('A')">Eliminação de Gauss A</button>
+<button onclick="gauss('B')">Eliminação de Gauss B</button>
+<button onclick="solve('A')">Resolver Sistema A</button>
+<button onclick="solve('B')">Resolver Sistema B</button>
+
+<hr>
+
+<div class="section-title">Resultado</div>
+<div id="resultado"></div>
+
+</div>
+<script src="matrix.js"></script>
+<script src="vector.js"></script>
+<script src="linearAlgebra.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
